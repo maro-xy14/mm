@@ -1,0 +1,174 @@
+body {
+  background-color: hsl(226, 43%, 10%);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  position: relative;
+  top: 200px;
+}
+.container {
+  display: grid;
+  grid-template-columns: 240px 240px 240px 240px;
+  grid-template-rows: 230px 230px;
+  grid-template-areas:
+    "info work play study"
+    "info exercies social self-care";
+  gap: 40px;
+}
+.info {
+  grid-area: info;
+  background-color: hsl(235, 46%, 20%);
+  border-radius: 20px;
+}
+.profile {
+  height: 340px;
+  width: 240px;
+  border-radius: 20px;
+  background-color: hsl(246, 80%, 60%);
+}
+.name {
+  height: 140px;
+  width: 220px;
+  background-color: hsl(235, 46%, 20%);
+  border-radius: 20px;
+  padding: 10px;
+}
+.work {
+  grid-area: work;
+  background-color: hsl(15, 100%, 70%);
+  border-radius: 20px;
+}
+.nav1 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(15, 100%, 70%);
+  border-radius: 20px;
+}
+.fotter {
+  height: 161px;
+  width: 200px;
+  background-color: hsl(235, 46%, 20%);
+  border-radius: 20px;
+  padding: 20px;
+  z-index: 1;
+  position: relative;
+}
+.play {
+  grid-area: play;
+  background-color: hsl(195, 74%, 62%);
+  border-radius: 20px;
+}
+.nav2 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(195, 74%, 62%);
+  border-radius: 20px;
+}
+.study {
+  grid-area: study;
+  background-color: hsl(348, 100%, 68%);
+  border-radius: 20px;
+}
+.nav3 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(348, 100%, 68%);
+  border-radius: 20px;
+}
+.exercies {
+  grid-area: exercies;
+  background-color: hsl(145, 58%, 55%);
+  border-radius: 20px;
+}
+.nav4 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(145, 58%, 55%);
+  border-radius: 20px;
+}
+.social {
+  grid-area: social;
+  background-color: hsl(264, 64%, 52%);
+  border-radius: 20px;
+}
+.nav5 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(264, 64%, 52%);
+  border-radius: 20px;
+}
+.self-care {
+  grid-area: self-care;
+  background-color: hsl(43, 84%, 65%);
+  border-radius: 20px;
+}
+.nav6 {
+  height: 40px;
+  width: 230px;
+  background-color: hsl(43, 84%, 65%);
+  border-radius: 20px;
+}
+h3 {
+  display: inline;
+  color: white;
+  font-size: 18px;
+}
+.op {
+  position: relative;
+  left: 140px;
+}
+.od {
+  position: relative;
+  left: 120px;
+}
+h1 {
+  color: white;
+  font-size: 40px;
+}
+.bl {
+  color: hsl(236, 100%, 87%);
+  font-size: 14px;
+}
+.info_img {
+  height: 80px;
+  width: 80px;
+  border-radius: 40px;
+  border: solid 3px white;
+  position: relative;
+  left: 20px;
+  top: 30px;
+}
+.pl {
+  position: relative;
+  top: 30px;
+  left: 25px;
+  color: hsl(236, 100%, 87%);
+}
+.info_tit {
+  color: white;
+  position: relative;
+  top: 15px;
+  left: 20px;
+  font-size: 35px;
+}
+.info_l {
+  color: white;
+  font-size: 35px;
+  position: relative;
+  left: 20px;
+  bottom: 10px;
+}
+.name_tabs {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.icon {
+  height: 50px;
+  width: 50px;
+  position: relative;
+  /* bottom: 10px; */
+  left: 180px;
+  z-index: 0;
+}
